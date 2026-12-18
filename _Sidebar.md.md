@@ -1,4 +1,4 @@
-### NoraNest — Work Sample
+### NoraNest
 - [[Home|Case Study Overview]]
 - [[Market Opportunity & Competitive White Space]]
 - [[Architecture & AI Guardrails]]
